@@ -18578,6 +18578,7 @@ header.sticky-on.sticky .navbar-wrap {
 }
 
 .services-key__content {
+  min-height: 400px;
   background: #fff4ed; /* #edf6ff; */
   border: 2px solid transparent;
   padding: 50px 25px 43px;
