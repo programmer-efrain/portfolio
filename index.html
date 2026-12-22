@@ -319,7 +319,7 @@
                 <div class="about-image about-image--modern position-relative">
                   <div class="shape wow fadeInRight" data-wow-delay="1s" data-wow-duration="1.2s"></div>
                   <div class="inner">
-                    <img src="/portfolio/assets/images/home6/about/about-thumb-moder-1.jpg" alt="About" class="rounded-circle" />
+                    <img src="/portfolio/assets/images/home6/about/crear-pagina-web.jpg" alt="About" class="rounded-circle" />
                     <div class="video">
                       <a class="video-link" href="https://youtu.be/yJg-Y5byMMw" data-fancybox>
                         <i class="fas fa-play"></i>
@@ -892,74 +892,14 @@
 			<div class="col-lg-3 col-md-6 mb-30">
 			  <div class="footer-widget">
 				<div class="footer-widget__log mb-30">
-				  	<canvas id="mainLogoFooter"></canvas>
-					<script>
-						  const canvasFooter = document.getElementById("mainLogoFooter");
-						  canvasFooter.width = 167;
-						  canvasFooter.height = 38;
-						  let showCursor = true;
-
-						  const ctxFooter = canvasFooter.getContext("2d");
-
-								// Aseguramos que el fondo sea transparente (sin dibujar un fondo)
-						  canvasFooter.style.backgroundColor = "transparent";
-
-						  function createCursor() {
-						  // Fondo del banner
-						  ctxFooter.fillStyle = "#ffffff"; 
-						  ctxFooter.fillRect(0, 0, canvasFooter.width, canvasFooter.height);
-
-						  // Texto del banner
-						  ctxFooter.font = "bold 23px monospace";
-						  /*
-						  Console
-						  system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, 
-						  "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
-						  */
-						  ctxFooter.fillStyle = "#f24805";
-						  ctxFooter.fillText("$DEVELOPER", 5, 25);
-
-						  if (showCursor) {
-						  ctxFooter.fillRect( ctxFooter.measureText("$DEVELOPER").width + 5, 10, 12, 17);
-						  } else {
-							ctxFooter.fillRect( ctxFooter.measureText("$DEVELOPER").width + 5, 23, 12, 3);
-						  }
-						  }
-
-						  function toggleCursor() {
-						  showCursor = !showCursor;
-						  createCursor();
-						  }
-
-						  setInterval(toggleCursor, 500);
-						  createCursor();
-					</script>
+					<img class="footer-shape footer-shape--left wow fadeInLeft" data-wow-delay="1.5s"
+		src="/portfolio/assets/images/logo-dev-footer.png" alt="Shape" />
 				</div>
 				<div class="footer-widget__social">
 				  <ul>
 					<li class="footer-widget__social_list">
-					  <a class="footer-widget__social_list--link facebook" href="javascript:void(0);">
-						<i class="fab fa-facebook-f"></i>
-					  </a>
-					</li>
-					<li class="footer-widget__social_list">
-					  <a class="footer-widget__social_list--link twitter" href="javascript:void(0);">
-						<i class="fab fa-twitter"></i>
-					  </a>
-					</li>
-					<li class="footer-widget__social_list">
-					  <a class="footer-widget__social_list--link instagram" href="javascript:void(0);">
-						<i class="fab fa-instagram"></i>
-					  </a>
-					</li>
-					<li class="footer-widget__social_list">
 					  <a class="footer-widget__social_list--link linkedin" href="javascript:void(0);">
 						<i class="fab fa-linkedin-in"></i>
-					  </a>
-					</li>
-					<li class="footer-widget__social_list">
-					  <a class="footer-widget__social_list--link pinterest" href="javascript:void(0);">
-						<i class="fab fa-pinterest-p"></i>
 					  </a>
 					</li>
 				  </ul>
@@ -1015,7 +955,7 @@
 			<div class="col-lg-2 col-md-6 offset-lg-1 mb-25">
 			  <div class="footer-widget">
 				<div class="footer-widget__title">
-				  <h3 class="footer-widget__title_heading">Support</h3>
+				  <h3 class="footer-widget__title_heading">Contácto</h3>
 				</div>
 				<div class="footer-widget__menu">
 				  <div class="badge-base LI-profile-badge" data-locale="es_ES" data-size="large" data-theme="dark" data-type="HORIZONTAL" data-vanity="efrain-garcia-trejo" data-version="v1">
